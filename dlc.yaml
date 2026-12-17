@@ -1,0 +1,3 @@
+project: test-dlc-project
+gates:
+  unit_coverage_min: 80

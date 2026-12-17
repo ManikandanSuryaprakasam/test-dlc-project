@@ -1,0 +1,4 @@
+_commit: v0.1.0
+_src_path: https://github.com/ManikandanSuryaprakasam/test-dlc-kit.git
+project_name: test-dlc-project
+unit_coverage_min: 80
